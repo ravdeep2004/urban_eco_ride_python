@@ -1,0 +1,4 @@
+Hub,VehicleID,Model,Battery,Type
+Downtown,C1,Tesla,90,ElectricCar
+Downtown,S1,Ola,85,ElectricScooter
+Airport,C2,Tesla X,70,ElectricCar

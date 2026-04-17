@@ -1,0 +1,24 @@
+{
+    "Downtown": [
+        {
+            "id": "C1",
+            "model": "Tesla",
+            "battery": 90,
+            "type": "ElectricCar"
+        },
+        {
+            "id": "S1",
+            "model": "Ola",
+            "battery": 85,
+            "type": "ElectricScooter"
+        }
+    ],
+    "Airport": [
+        {
+            "id": "C2",
+            "model": "Tesla X",
+            "battery": 70,
+            "type": "ElectricCar"
+        }
+    ]
+}
